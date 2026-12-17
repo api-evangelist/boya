@@ -66,27 +66,70 @@
 
 Boya is a technology company focused on innovative solutions. We have the courage to challenge the status quo, a bias for action, curiosity and passion. Our customers love what we do and advocate on our behalf, driving limitless potential. We inspire each other with a thirst for excellence, integrity, humility, and continuous learning.
 
-**Areas:** Company
+**Areas:** Fintech · Banking · Payments · Payroll · Expense Management · Working Capital
 
 ## Boya on APIs.io
 
 Everything profiled for Boya is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/boya/](https://apis.io/providers/boya/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Boya API](https://apis.io/apis/boya/boya-api-2/) — API for managing expenses, teams, statements, and employees.
+- [Boya API](https://apis.io/apis/boya/boya-api/) — Boya API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-16); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Boya Webhooks](https://apis.io/asyncapis/boya/boya-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Boya API Rules](https://apis.io/rules/boya/boya-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Boya Authentication](https://apis.io/security/boya/boya-authentication/)
 - [Boya Domain Security](https://apis.io/security/boya/boya-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Boya Scopes](https://apis.io/scopes/boya/boya-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Boya Plans Pricing](https://apis.io/plans/boya/boya-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Boya Rate Limits](https://apis.io/rate-limits/boya/boya-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://boyahq.com/)
+- [Documentation](https://developer.boyahq.com/)
+- [API reference](https://developer.boyahq.com/api-reference)
+- [Pricing](https://www.boyahq.com/pricing)
+- [Support](https://support.boyahq.com)
+- [Blog](https://www.boyahq.com/blog)
+- [Terms of service](https://www.boyahq.com/terms-and-conditions)
+- [Privacy policy](https://www.boyahq.com/privacy-policy)
 
 ## API Evangelist rating
 
